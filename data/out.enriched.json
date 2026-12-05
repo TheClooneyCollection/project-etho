@@ -1,8 +1,46 @@
 {
   "metadata": {
-    "last_updated": "2026-12-03T04:39:27Z"
+    "last_updated": "2026-12-05T22:10:50Z"
   },
   "videos": [
+    {
+      "Added date": "2026-12-05T00:00:00",
+      "Content type": "Hermitcraft",
+      "Creator": "TangoTek",
+      "Date": "",
+      "Date type": "S",
+      "Icon": "",
+      "Media type": "VOD",
+      "Notes": "",
+      "Overlap": "▓▓▓▓▓▓▓▓▓▓",
+      "timestamp 1": "00h24m16s",
+      "timestamp 1 link": "https://www.youtube.com/watch?v=a_ENeqv1Qz4&t=00h24m16s",
+      "timestamp 1 thumbnail": "https://i.ytimg.com/vi/a_ENeqv1Qz4/maxresdefault.jpg",
+      "timestamp 1 title": "Hermitcraft - Etho Visit and Build Prep!",
+      "timestamp 2": "",
+      "timestamp 2 link": "",
+      "timestamp 2 thumbnail": "",
+      "timestamp 2 title": ""
+    },
+    {
+      "Added date": "2026-12-05T00:00:00",
+      "Content type": "Life Series",
+      "Creator": "BdoubleO100\n",
+      "Date": "2026-12-04T00:00:00",
+      "Date type": "U",
+      "Icon": "",
+      "Media type": "Video",
+      "Notes": "Minion",
+      "Overlap": "▓▓▓▓▓▓▓▓▓▓",
+      "timestamp 1": "00h11m16s",
+      "timestamp 1 link": "https://www.youtube.com/watch?v=ct5rRdanXkA&t=00h11m16s",
+      "timestamp 1 thumbnail": "https://i.ytimg.com/vi/ct5rRdanXkA/maxresdefault.jpg",
+      "timestamp 1 title": "I Am a Natural-Born Leader (Feat. Ethoslab) :: Final Life",
+      "timestamp 2": "",
+      "timestamp 2 link": "",
+      "timestamp 2 thumbnail": "",
+      "timestamp 2 title": ""
+    },
     {
       "Added date": "2026-12-02T00:00:00",
       "Content type": "Hermitcraft",
