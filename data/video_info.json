@@ -245,6 +245,12 @@
     "thumbnail": null,
     "title": null
   },
+  "https://www.twitch.tv/videos/2951303588": {
+    "fetched_at": "2026-12-07T14:45:55Z",
+    "source": "twitch_og",
+    "thumbnail": null,
+    "title": "I'm BACK - GoodTimesWithScar on Twitch"
+  },
   "https://www.youtube.com/live/5UFgKAcFUF0&t=00h17m19s": {
     "fetched_at": "2026-02-12T15:42:23Z",
     "source": "youtube_oembed_watch",
